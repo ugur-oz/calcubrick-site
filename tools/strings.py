@@ -1,0 +1,43 @@
+# Text that exists only on the website. App texts come from content.json.
+# soon, try, placeholder hint, tape, tools heading, free heading, pro heading, pro sub, why heading, contact link, contact note, languages
+S = {
+'en': dict(soon='Coming soon to Google Play', tryit='Try it: type any mix of units', tape='Where the mark goes on your tape', tools='Where a wrong number gets expensive', free='Free, no limits', pro='Pro', prosub='7-day free trial, no card. Then yearly, or pay once for life.', why='Why switch', contact='Contact', bad='Finish the expression, for example 8\' 4 1/2" + 60 mm'),
+'es': dict(soon='Próximamente en Google Play', tryit='Pruébala: mezcla las unidades que quieras', tape='Dónde va la marca en tu cinta', tools='Donde un número equivocado sale caro', free='Gratis, sin límites', pro='Pro', prosub='Prueba de 7 días, sin tarjeta. Después, plan anual o un pago único de por vida.', why='Por qué cambiarse', contact='Contacto', bad='Completa la cuenta, por ejemplo 2,4 m + 35 cm'),
+'fr': dict(soon='Bientôt sur Google Play', tryit='Essaie : mélange les unités comme tu veux', tape='Où tracer le repère sur ton mètre', tools='Là où une erreur de calcul coûte cher', free='Gratuit, sans limite', pro='Pro', prosub='Essai de 7 jours, sans carte. Ensuite, abonnement annuel ou un seul achat à vie.', why='Pourquoi changer', contact='Contact', bad='Termine le calcul, par exemple 2,4 m + 35 cm'),
+'de': dict(soon='Bald bei Google Play', tryit='Probier es aus: Einheiten beliebig mischen', tape='Hier sitzt der Strich auf dem Maßband', tools='Wo ein falsches Maß teuer wird', free='Kostenlos, ohne Limit', pro='Pro', prosub='7 Tage gratis testen, ohne Karte. Danach jährlich oder einmal zahlen auf Lebenszeit.', why='Warum wechseln', contact='Kontakt', bad='Rechnung vervollständigen, zum Beispiel 2,4 m + 35 cm'),
+'ja': dict(soon='Google Playで近日公開', tryit='お試し:単位を混ぜて入力できます', tape='メジャーの墨付け位置', tools='計算ミスが高くつく作業に', free='無料・制限なし', pro='Pro', prosub='7日間無料体験、カード不要。その後は年額、または買い切り。', why='選ばれる理由', contact='お問い合わせ', bad='式を最後まで入力してください(例:2.4 m + 35 cm)'),
+'pt': dict(soon='Em breve no Google Play', tryit='Teste: misture as unidades que quiser', tape='Onde fica a marca na sua trena', tools='Onde um número errado sai caro', free='Grátis, sem limites', pro='Pro', prosub='Teste de 7 dias, sem cartão. Depois, plano anual ou pagamento único vitalício.', why='Por que trocar', contact='Contato', bad='Complete a conta, por exemplo 2,4 m + 35 cm'),
+'tr': dict(soon='Yakında Google Play\'de', tryit='Dene: birimleri istediğin gibi karıştır', tape='İşaretin metredeki yeri', tools='Yanlış ölçünün pahalıya patladığı işler', free='Ücretsiz, sınırsız', pro='Pro', prosub='7 gün ücretsiz deneme, kart yok. Sonra yıllık ya da tek ödemeyle ömür boyu.', why='Neden geçmeli', contact='İletişim', bad='İşlemi tamamla, örneğin 2,4 m + 35 cm'),
+'ko': dict(soon='Google Play 출시 예정', tryit='직접 해보기: 단위를 섞어서 입력하세요', tape='줄자에서 표시할 위치', tools='계산이 틀리면 손해가 큰 작업', free='무료, 제한 없음', pro='Pro', prosub='7일 무료 체험, 카드 없음. 이후 연간 결제 또는 한 번 결제로 평생 사용.', why='바꾸는 이유', contact='문의', bad='식을 끝까지 입력하세요. 예: 2.4 m + 35 cm'),
+'pl': dict(soon='Wkrótce w Google Play', tryit='Wypróbuj: mieszaj jednostki, jak chcesz', tape='Gdzie postawić kreskę na miarce', tools='Tam, gdzie błąd w obliczeniach drogo kosztuje', free='Za darmo, bez limitów', pro='Pro', prosub='7 dni za darmo, bez karty. Potem plan roczny albo jedna płatność na zawsze.', why='Dlaczego warto', contact='Kontakt', bad='Dokończ działanie, na przykład 2,4 m + 35 cm'),
+'nl': dict(soon='Binnenkort op Google Play', tryit='Probeer het: combineer alle eenheden', tape='Waar het streepje op je rolmaat komt', tools='Waar een verkeerde maat duur wordt', free='Gratis, zonder limiet', pro='Pro', prosub='7 dagen gratis, zonder creditcard. Daarna per jaar, of één keer betalen voor altijd.', why='Waarom overstappen', contact='Contact', bad='Maak de som af, bijvoorbeeld 2,4 m + 35 cm'),
+'it': dict(soon='Presto su Google Play', tryit='Provala: mescola le unità come vuoi', tape='Dove va il segno sul tuo metro', tools='Dove un numero sbagliato costa caro', free='Gratis, senza limiti', pro='Pro', prosub='7 giorni gratis, senza carta. Poi piano annuale o un solo pagamento a vita.', why='Perché cambiare', contact='Contatti', bad='Completa il calcolo, per esempio 2,4 m + 35 cm'),
+}
+# Privacy: paragraph about this website. {gh} = link to GitHub's privacy statement.
+WEB = {
+'en': '<b>This website.</b> The site sets no cookies and uses no analytics; the calculator on the home page runs in your browser and sends nothing. The site is hosted on GitHub Pages. GitHub (GitHub, Inc., USA) receives your IP address when you open a page and may log it for security; see {gh}.',
+'es': '<b>Este sitio web.</b> El sitio no usa cookies ni analíticas; la calculadora de la página principal funciona en tu navegador y no envía nada. El sitio está alojado en GitHub Pages. GitHub (GitHub, Inc., EE. UU.) recibe tu dirección IP al abrir una página y puede registrarla por seguridad; consulta {gh}.',
+'fr': '<b>Ce site web.</b> Le site n\'utilise ni cookies ni analytique ; la calculatrice de la page d\'accueil fonctionne dans ton navigateur et n\'envoie rien. Le site est hébergé sur GitHub Pages. GitHub (GitHub, Inc., États-Unis) reçoit ton adresse IP quand tu ouvres une page et peut l\'enregistrer pour des raisons de sécurité ; voir {gh}.',
+'de': '<b>Diese Website.</b> Die Website setzt keine Cookies und nutzt keine Analyse; der Rechner auf der Startseite läuft in deinem Browser und sendet nichts. Die Website liegt bei GitHub Pages. GitHub (GitHub, Inc., USA) erhält beim Öffnen einer Seite deine IP-Adresse und kann sie aus Sicherheitsgründen protokollieren; siehe {gh}.',
+'ja': '<b>このウェブサイト。</b>本サイトはCookieも解析ツールも使用しません。トップページの計算機はブラウザ内で動作し、何も送信しません。本サイトはGitHub Pagesで公開しています。ページを開くとGitHub(GitHub, Inc.、米国)がIPアドレスを受け取り、セキュリティのために記録することがあります。詳しくは{gh}をご覧ください。',
+'pt': '<b>Este site.</b> O site não usa cookies nem análises; a calculadora da página inicial roda no seu navegador e não envia nada. O site está hospedado no GitHub Pages. O GitHub (GitHub, Inc., EUA) recebe seu endereço IP quando você abre uma página e pode registrá-lo por segurança; veja {gh}.',
+'tr': '<b>Bu web sitesi.</b> Site çerez ve analiz aracı kullanmaz; ana sayfadaki hesap makinesi tarayıcında çalışır ve hiçbir şey göndermez. Site GitHub Pages üzerinde barındırılır. Bir sayfa açtığında GitHub (GitHub, Inc., ABD) IP adresini alır ve güvenlik için kaydedebilir; bkz. {gh}.',
+'ko': '<b>이 웹사이트.</b> 이 사이트는 쿠키나 분석 도구를 사용하지 않습니다. 첫 페이지의 계산기는 브라우저에서 작동하며 아무것도 전송하지 않습니다. 사이트는 GitHub Pages에서 호스팅됩니다. 페이지를 열면 GitHub(GitHub, Inc., 미국)이 IP 주소를 받으며 보안을 위해 기록할 수 있습니다. {gh}를 참고하세요.',
+'pl': '<b>Ta strona internetowa.</b> Strona nie używa plików cookie ani analityki; kalkulator na stronie głównej działa w przeglądarce i niczego nie wysyła. Strona jest hostowana w GitHub Pages. GitHub (GitHub, Inc., USA) otrzymuje Twój adres IP, gdy otwierasz stronę, i może go zapisywać ze względów bezpieczeństwa; zobacz {gh}.',
+'nl': '<b>Deze website.</b> De site plaatst geen cookies en gebruikt geen analyse; de rekenmachine op de startpagina draait in je browser en verstuurt niets. De site staat op GitHub Pages. GitHub (GitHub, Inc., VS) ontvangt je IP-adres wanneer je een pagina opent en kan dat vastleggen voor de beveiliging; zie {gh}.',
+'it': '<b>Questo sito.</b> Il sito non usa cookie né strumenti di analisi; la calcolatrice nella pagina iniziale funziona nel tuo browser e non invia nulla. Il sito è ospitato su GitHub Pages. GitHub (GitHub, Inc., USA) riceve il tuo indirizzo IP quando apri una pagina e può registrarlo per motivi di sicurezza; vedi {gh}.',
+}
+# Contact line until there is a support email. Issues are public.
+ISSUE = {
+'en': 'write to us on {i}. Messages there are public, so please leave out personal data.',
+'es': 'escríbenos en {i}. Los mensajes son públicos, así que no incluyas datos personales.',
+'fr': 'écris-nous sur {i}. Les messages y sont publics, n\'indique donc pas de données personnelles.',
+'de': 'schreib uns auf {i}. Nachrichten dort sind öffentlich, gib also keine persönlichen Daten an.',
+'ja': '{i}からご連絡ください。投稿は公開されるため、個人情報は書かないでください。',
+'pt': 'escreva para nós no {i}. As mensagens são públicas, então não inclua dados pessoais.',
+'tr': 'bize {i} üzerinden yaz. Oradaki mesajlar herkese açıktır, kişisel bilgi yazma.',
+'ko': '{i}에 글을 남겨 주세요. 글은 공개되므로 개인정보는 적지 마세요.',
+'pl': 'napisz do nas na {i}. Wiadomości są tam publiczne, więc nie podawaj danych osobowych.',
+'nl': 'schrijf ons op {i}. Berichten daar zijn openbaar, dus laat persoonsgegevens weg.',
+'it': 'scrivici su {i}. I messaggi sono pubblici, quindi non inserire dati personali.',
+}

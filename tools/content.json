@@ -1,0 +1,846 @@
+{
+ "pages": {
+  "en": {
+   "title": "Construction Calculator",
+   "short": "Feet-inch fractions & metric. Stairs, rafters, cut list. No ads. Buy once.",
+   "intro": "The construction calculator for people who build. Feet, inches and fractions or millimetres in one line: 12' 6 1/2\" + 870 mm + 3.25 m just works. A feet inch calculator, stair stringer calculator, rafter calculator and cut list optimizer in one app, with no ads and no account.",
+   "trades": "Made for carpenters, framers, roofers, stair builders, cabinet makers, woodworkers, remodelers, handymen, contractors and DIY builders.",
+   "note": "Results are for information. Check measurements before cutting or buying.",
+   "free": [
+    "Feet-inch-fraction calculator and metric calculator with paper tape and 9 memories",
+    "Fraction calculator down to 1/64\", with honest rounding: \"≈ 15/16\" (exact 11/12\")\" instead of a silent error",
+    "Right triangle and roof pitch calculator (X/12, degrees, %), square check (3-4-5), equal spacing for balusters, fence posts and pickets"
+   ],
+   "pro": [
+    "Rafter calculator: common rafters, hips, valleys and jack rafters with plumb and seat cuts and birdsmouth, including irregular hips with two different pitches",
+    "Stair calculator: riser and tread, floor finishes, tread thickness, nosing, stringer layout marks; L and U stairs with a landing and marks for each flight; deck stairs with stringer count and tread boards",
+    "Hands-free: the phone reads your stringer marks aloud while you mark the board",
+    "Cut list optimizer with saw kerf and mixed stock lengths: which boards to buy and how to cut them. 2D sheet cutting for plywood, OSB and MDF",
+    "Send stringers, rafters and studs straight to the cut list",
+    "Crown molding, polygon and compound miter angles for splayed boxes",
+    "Concrete calculator (slabs, footings, columns, bags), bricks and blocks, drywall, tiles, deck boards, paint, gravel and mulch, stud layout, rake walls, board feet",
+    "PDF export of results, cut lists and projects; home screen widget",
+    "Unlimited projects; send a whole project to your crew by WhatsApp or email, no account needed"
+   ],
+   "why": [
+    "No account, no email, no internet needed, no ads, no tracking",
+    "Pro for life is a one-time purchase. It comes back automatically on every phone with your Google account. No license codes.",
+    "Voice input: say \"12 feet 6 inches plus 87 inches\" and get the answer, hands free",
+    "Big keys that work with gloves; sun mode with high contrast",
+    "11 languages: English, Spanish, French, German, Japanese, Portuguese, Turkish, Korean, Polish, Dutch, Italian",
+    "Missing a tool? Tell us in the app. We read every message."
+   ],
+   "h1": "Feet-inch & metric.",
+   "h2": "One line. Every trade.",
+   "chips": [
+    "No ads",
+    "Buy once",
+    "Works offline"
+   ],
+   "tools": [
+    "Stairs & stringer",
+    "Common rafter",
+    "Cut list optimiser",
+    "Concrete"
+   ],
+   "exact": "Exact",
+   "calc": "Calculator",
+   "privacy": "Privacy",
+   "terms": "Terms of use",
+   "err": "Units don't match"
+  },
+  "es": {
+   "title": "Calculadora de Obra",
+   "short": "Obra en pies, pulgadas y métrico: escaleras, techos, cortes. Sin anuncios.",
+   "intro": "La calculadora de construcción para quien trabaja en obra, en español. Pies, pulgadas y fracciones o milímetros en una sola línea: 12' 6 1/2\" + 870 mm funciona. Calculadora de pies y pulgadas, calculadora de escaleras, cabios y optimizador de cortes en una app, sin anuncios y sin cuenta.",
+   "trades": "Para carpinteros, albañiles, techadores, contratistas, ebanistas y quien hace sus propias obras.",
+   "note": "Los resultados son informativos. Verifica las medidas antes de cortar o comprar.",
+   "free": [
+    "Calculadora de pies, pulgadas y fracciones y calculadora métrica, con historial y 9 memorias",
+    "Fracciones hasta 1/64\" con redondeo honesto: ves el valor exacto, no un error escondido",
+    "Triángulo rectángulo y pendiente de techo (X/12, grados, %), escuadra 3-4-5, espaciado uniforme para balaustres y postes"
+   ],
+   "pro": [
+    "Cabios, limatesas, limahoyas y cabios cortos con cortes y boca de pájaro",
+    "Calculadora de escaleras: contrahuella y huella, acabados, grosor de huella, vuelo y marcas en la zanca; escaleras en L y en U con descanso",
+    "Manos libres: el teléfono lee en voz alta las marcas de la zanca",
+    "Optimizador de cortes con ancho de corte de la sierra y varios largos de madera: qué tablas comprar y cómo cortarlas. Corte de tableros",
+    "Concreto y hormigón (losas, zapatas, columnas, sacos), ladrillos y bloques, placas de yeso, baldosas, terraza, pintura, grava, montantes",
+    "Ángulos de inglete, moldura de corona e inglete compuesto",
+    "PDF de resultados y listas de corte; widget en pantalla de inicio; proyectos ilimitados"
+   ],
+   "why": [
+    "Sin cuenta, sin internet, sin anuncios, sin rastreo",
+    "Pro de por vida es un pago único y vuelve solo en cada teléfono con tu cuenta de Google",
+    "Teclas grandes para usar con guantes; modo sol con alto contraste"
+   ],
+   "h1": "Pies, pulgadas y metro.",
+   "h2": "En una sola línea.",
+   "chips": [
+    "Sin anuncios",
+    "Pago único",
+    "Sin internet"
+   ],
+   "tools": [
+    "Escalera y zanca",
+    "Cabio común",
+    "Optimizador de cortes",
+    "Hormigón"
+   ],
+   "exact": "Exacto",
+   "calc": "Calculadora",
+   "privacy": "Privacidad",
+   "terms": "Condiciones de uso",
+   "err": "Las unidades no coinciden"
+  },
+  "fr": {
+   "title": "Calculatrice chantier",
+   "short": "Calcul escalier, pente de toit, débit, béton. Métrique, pieds-pouces. Sans pub.",
+   "intro": "La calculatrice de chantier des gens du métier. Millimètres, mètres ou pieds, pouces et fractions sur une seule ligne : 2,4 m + 35 cm + 1/2\" fonctionne. Calcul d'escalier, chevrons, pente de toit et optimisation de débit dans une seule appli, sans pub et sans compte.",
+   "trades": "Pour menuisiers, charpentiers, couvreurs, maçons, plaquistes, artisans et bricoleurs.",
+   "note": "Les résultats sont indicatifs. Vérifie les mesures avant de couper ou d'acheter.",
+   "free": [
+    "Calculatrice métrique et pieds-pouces-fractions avec historique et 9 mémoires",
+    "Arrondi honnête : la valeur exacte reste visible",
+    "Triangle rectangle et pente de toit (degrés, %, X/12), contrôle d'équerre 3-4-5, répartition égale pour balustres et poteaux"
+   ],
+   "pro": [
+    "Chevrons, arêtiers, noues et empannons avec coupes et embrèvement",
+    "Calcul d'escalier : hauteur de marche, giron, revêtements, épaisseur de marche, nez de marche, repères sur le limon ; escaliers en L et en U avec palier",
+    "Mains libres : le téléphone lit les repères à voix haute",
+    "Optimisation de débit avec trait de scie et plusieurs longueurs de bois : quoi acheter et comment couper. Calepinage de panneaux",
+    "Béton (dalles, semelles, poteaux, sacs), briques et blocs, plaques de plâtre, carrelage, terrasse, peinture, gravier, montants",
+    "Angles d'onglet, moulures et onglet composé",
+    "Export PDF, widget d'écran d'accueil, projets illimités"
+   ],
+   "why": [
+    "Pas de compte, pas d'internet, pas de pub, aucun pistage",
+    "Pro à vie : un seul achat, restauré automatiquement sur chaque téléphone avec ton compte Google",
+    "Grandes touches utilisables avec des gants ; mode plein soleil"
+   ],
+   "h1": "Métrique et pieds-pouces.",
+   "h2": "Sur une seule ligne.",
+   "chips": [
+    "Sans pub",
+    "Achat unique",
+    "Hors ligne"
+   ],
+   "tools": [
+    "Escalier et limon",
+    "Chevron",
+    "Optimiseur de coupe",
+    "Béton"
+   ],
+   "exact": "Exact",
+   "calc": "Calculatrice",
+   "privacy": "Confidentialité",
+   "terms": "Conditions d'utilisation",
+   "err": "Les unités ne correspondent pas"
+  },
+  "de": {
+   "title": "Baurechner Treppe & Dach",
+   "short": "Treppenrechner, Dachneigung, Zuschnitt, Beton. Für Handwerker. Ohne Werbung.",
+   "intro": "Der Baurechner für Handwerker und Heimwerker. Millimeter, Meter oder Fuß und Zoll in einer Zeile: 2,4 m + 35 cm + 1/2\" einfach eintippen. Treppenrechner, Sparrenrechner, Dachneigung und Zuschnitt-Optimierer in einer App, ohne Werbung und ohne Konto.",
+   "trades": "Für Zimmerer, Tischler, Schreiner, Dachdecker, Treppenbauer, Trockenbauer, Maurer und Heimwerker.",
+   "note": "Ergebnisse dienen zur Information. Die App ersetzt keine Statik und bestätigt keine Normkonformität.",
+   "free": [
+    "Baurechner mit Rechenstreifen und 9 Speichern, metrisch oder Fuß-Zoll-Brüche",
+    "Ehrliche Rundung: der genaue Wert bleibt sichtbar",
+    "Rechtwinkliges Dreieck und Dachneigung (Grad, %, X/12), Rechtwinkligkeit prüfen (3-4-5), gleiche Abstände für Geländerstäbe und Zaunpfosten"
+   ],
+   "pro": [
+    "Sparren, Grat- und Kehlsparren, Schifter mit Lot- und Kervenschnitt",
+    "Treppenrechner: Steigung und Auftritt, Schrittmaß (2R + G), Beläge, Stufendicke, Unterschneidung, Anrissmaße für die Wange; L- und U-Treppen mit Podest und Maßen pro Lauf",
+    "Freihändig: das Handy liest die Anrissmaße vor",
+    "Zuschnitt optimieren mit Schnittbreite und mehreren Lagerlängen: was kaufen, wie schneiden. Plattenzuschnitt für OSB, MDF und Sperrholz",
+    "Beton berechnen (Platten, Fundamente, Stützen, Säcke), Ziegel und Steine, Gipskarton, Fliesen, Terrassendielen, Farbe, Kies, Ständerwerk",
+    "Gehrungswinkel, Deckenleisten und Verbundgehrung für schräge Kästen",
+    "PDF-Export, Startbildschirm-Widget, unbegrenzte Projekte"
+   ],
+   "why": [
+    "Kein Konto, kein Internet nötig, keine Werbung, kein Tracking",
+    "Pro auf Lebenszeit ist ein Einmalkauf und kommt auf jedem Handy mit deinem Google-Konto automatisch zurück",
+    "Große Tasten, auch mit Handschuhen; Sonnenmodus mit hohem Kontrast"
+   ],
+   "h1": "Millimeter und Zoll.",
+   "h2": "In einer Zeile.",
+   "chips": [
+    "Ohne Werbung",
+    "Einmal kaufen",
+    "Offline"
+   ],
+   "tools": [
+    "Treppe & Wange",
+    "Sparren",
+    "Zuschnitt-Optimierer",
+    "Beton"
+   ],
+   "exact": "Exakt",
+   "calc": "Rechner",
+   "privacy": "Datenschutz",
+   "terms": "Nutzungsbedingungen",
+   "err": "Einheiten passen nicht"
+  },
+  "ja": {
+   "title": "大工計算機・寸勾配・階段",
+   "short": "寸勾配・尺寸・mm対応。階段、垂木、木取り、コンクリート。広告なし、買い切り。",
+   "intro": "現場の大工さん・職人さんのための建築計算機。mm・尺・寸・間、フィート・インチを1行で計算できます。寸勾配の計算、階段の計算、垂木の長さ、木取りの最適化をひとつのアプリで。広告なし、アカウント不要。",
+   "trades": "大工、工務店、屋根職人、内装、家具職人、DIYの方に。",
+   "note": "計算結果は参考値です。切断・購入の前に寸法を確認してください。",
+   "free": [
+    "履歴と9つのメモリ付きの大工電卓(mm、尺寸、フィート・インチ・分数)",
+    "正直な丸め:正確な値も表示",
+    "直角三角形と屋根勾配(寸勾配・度・%)、3-4-5の直角確認、等間隔の割付"
+   ],
+   "pro": [
+    "垂木、隅木・谷木、配付垂木の長さと切り墨",
+    "階段計算:蹴上げ・踏面、仕上げ厚、踏板厚、段鼻、側桁の墨付け寸法。踊り場付きのL型・U型階段(区間ごとの寸法)",
+    "ハンズフリー:墨付け寸法を読み上げ",
+    "木取り最適化(刃厚・複数の定尺に対応):何本買ってどう切るか。合板・ボードの板取り",
+    "コンクリート(土間、基礎、柱、袋数)、レンガ・ブロック、石膏ボード、タイル、デッキ、塗料、砕石、間柱割付、坪表示",
+    "留め角、廻り縁、開き箱の複合留め角",
+    "PDF出力、ホーム画面ウィジェット、プロジェクト無制限"
+   ],
+   "why": [
+    "アカウント不要、ネット不要、広告なし、トラッキングなし",
+    "Pro買い切りは同じGoogleアカウントのどの端末でも自動で復元",
+    "手袋でも押しやすい大きなキー、屋外でも見やすい高コントラスト表示"
+   ],
+   "h1": "mm・尺寸・寸勾配。",
+   "h2": "職人のための計算機。",
+   "chips": [
+    "広告なし",
+    "買い切り",
+    "オフライン"
+   ],
+   "tools": [
+    "階段と側桁",
+    "垂木",
+    "木取り最適化",
+    "コンクリート"
+   ],
+   "exact": "正確な値",
+   "calc": "電卓",
+   "privacy": "プライバシー",
+   "terms": "利用規約",
+   "err": "単位が合いません"
+  },
+  "pt": {
+   "title": "Calculadora de Obra",
+   "short": "Escada, telhado, plano de corte, concreto. Métrico e pés-polegadas. Sem anúncios",
+   "intro": "A calculadora de obra de quem constrói. Metros, centímetros, milímetros ou pés e polegadas na mesma linha: 2,4 m + 35 cm + 1/2\" funciona. Calculadora de escada, caibros, inclinação de telhado e plano de corte em um só app, sem anúncios e sem conta.",
+   "trades": "Para carpinteiros, pedreiros, marceneiros, telhadistas, empreiteiros e quem faz a própria obra.",
+   "note": "Os resultados são informativos. Confira as medidas antes de cortar ou comprar.",
+   "free": [
+    "Calculadora de construção com histórico e 9 memórias, métrica ou pés-polegadas-frações",
+    "Arredondamento honesto: o valor exato continua visível",
+    "Triângulo retângulo e inclinação de telhado (graus, %, X/12), esquadro 3-4-5, espaçamento igual para guarda-corpo e cerca"
+   ],
+   "pro": [
+    "Caibros, espigões, rincões e caibros curtos com cortes",
+    "Calculadora de escada: espelho e piso, acabamentos, espessura do degrau, bocel e marcas no banzo; escadas em L e em U com patamar",
+    "Mãos livres: o celular lê as marcas em voz alta",
+    "Plano de corte com espessura da serra e vários comprimentos: o que comprar e como cortar. Corte de chapas de MDF e compensado",
+    "Cálculo de concreto (laje, sapata, pilar, sacos), tijolos e blocos, drywall, pisos e azulejos, deck, tinta, brita, montantes",
+    "Ângulos de meia-esquadria e esquadria composta",
+    "PDF, widget na tela inicial, projetos ilimitados"
+   ],
+   "why": [
+    "Sem conta, sem internet, sem anúncios, sem rastreamento",
+    "Pro vitalício é pagamento único e volta sozinho em qualquer celular com sua conta Google",
+    "Teclas grandes para usar com luvas; modo sol com alto contraste"
+   ],
+   "h1": "Metro, pés e polegadas.",
+   "h2": "Numa linha só.",
+   "chips": [
+    "Sem anúncios",
+    "Pague uma vez",
+    "Offline"
+   ],
+   "tools": [
+    "Escada e banzo",
+    "Caibro comum",
+    "Otimizador de cortes",
+    "Concreto"
+   ],
+   "exact": "Exato",
+   "calc": "Calculadora",
+   "privacy": "Privacidade",
+   "terms": "Termos de uso",
+   "err": "As unidades não combinam"
+  },
+  "tr": {
+   "title": "İnşaat Hesap Makinesi",
+   "short": "Merdiven hesaplama, çatı eğimi, kesim listesi, beton hesabı. Reklamsız usta işi.",
+   "intro": "Sahada çalışan ustaların inşaat hesap makinesi. Metre, santim, milimetre ya da feet-inç tek satırda: 2,4 m + 35 cm + 1/2\" yazman yeter. Merdiven hesaplama, mertek, çatı eğimi ve kesim optimizasyonu tek uygulamada; reklamsız, hesap açmadan.",
+   "trades": "Marangoz, kalıpçı, çatı ustası, mobilyacı, alçıpan ustası, müteahhit ve kendi işini yapanlar için.",
+   "note": "Sonuçlar bilgi amaçlıdır. Kesmeden ya da almadan önce ölçüleri kontrol et.",
+   "free": [
+    "Kağıt şeritli ve 9 hafızalı hesap makinesi; metrik ya da feet-inç-kesir",
+    "Dürüst yuvarlama: tam değer de görünür",
+    "Dik üçgen ve çatı eğimi (derece, %, X/12), 3-4-5 gönye kontrolü, korkuluk ve çit direği için eşit aralık"
+   ],
+   "pro": [
+    "Mertek, köşe ve dere mertekleri, kısa mertekler; kesim açıları",
+    "Merdiven hesaplama: rıht ve basamak, kaplama, basamak kalınlığı, burun, limon işaretleri; sahanlıklı L ve U merdiven, her kol için ayrı ölçü",
+    "Eller serbest: telefon limon işaretlerini sesli okur",
+    "Kesim listesi ve kesim optimizasyonu: testere payı ve farklı boy kereste ile neyi alacağını ve nasıl keseceğini söyler. Levha (MDF, OSB, kontrplak) kesimi",
+    "Beton hesabı (döşeme, temel, kolon, torba), tuğla ve blok, alçıpan, fayans, deck, boya, mıcır, dikme düzeni",
+    "Gönye, kartonpiyer ve bileşik gönye açıları",
+    "PDF çıktısı, ana ekran widget'ı, sınırsız proje"
+   ],
+   "why": [
+    "Hesap yok, internet gerekmez, reklam yok, takip yok",
+    "Ömür boyu Pro tek seferlik ödenir ve Google hesabınla her telefonda kendiliğinden geri gelir",
+    "Eldivenle basılan büyük tuşlar; güneşte okunan yüksek kontrast"
+   ],
+   "h1": "Metre ve feet-inç.",
+   "h2": "Tek satırda.",
+   "chips": [
+    "Reklamsız",
+    "Tek seferlik",
+    "İnternetsiz"
+   ],
+   "tools": [
+    "Merdiven ve limon",
+    "Mertek",
+    "Kesim listesi optimizasyonu",
+    "Beton"
+   ],
+   "exact": "Tam",
+   "calc": "Hesap",
+   "privacy": "Gizlilik",
+   "terms": "Kullanım şartları",
+   "err": "Birimler uyuşmuyor"
+  },
+  "ko": {
+   "title": "건축 계산기·계단 계산",
+   "short": "계단 계산기, 지붕 경사, 재단 최적화, 콘크리트 계산. 광고 없음. 한 번 구매.",
+   "intro": "현장 기술자를 위한 건축 계산기, 한국어로. mm, cm, m 또는 피트·인치를 한 줄에 섞어 계산합니다: 2.4 m + 35 cm + 1/2\". 계단 계산기, 서까래, 지붕 경사, 재단 최적화를 하나의 앱에. 광고 없음, 계정 없음.",
+   "trades": "목수, 인테리어, 지붕, 가구, 시공사, 셀프 인테리어를 위해.",
+   "note": "결과는 참고용입니다. 자르거나 구매하기 전에 치수를 확인하세요.",
+   "free": [
+    "기록과 메모리 9개가 있는 계산기, 미터법 또는 피트·인치·분수",
+    "정직한 반올림: 정확한 값도 함께 표시",
+    "직각삼각형과 지붕 경사(도, %, X/12), 3-4-5 직각 확인, 난간·울타리 등간격, 평 면적 표시"
+   ],
+   "pro": [
+    "서까래, 추녀, 골 서까래, 짧은 서까래와 재단 각도",
+    "계단 계산기: 챌판과 디딤판, 마감재, 디딤판 두께, 코, 측판 먹선; 참이 있는 L·U자 계단, 구간별 치수",
+    "핸즈프리: 먹선 치수를 소리 내어 읽기",
+    "재단 최적화(톱날 두께, 여러 길이 자재): 무엇을 사서 어떻게 자를지. 합판·MDF 판재 재단",
+    "콘크리트 계산(슬래브, 기초, 기둥, 포대), 벽돌·블록, 석고보드, 타일, 데크, 페인트, 자갈, 샛기둥",
+    "연귀 각도, 몰딩, 복합 연귀",
+    "PDF, 홈 화면 위젯, 프로젝트 무제한"
+   ],
+   "why": [
+    "계정 없음, 인터넷 필요 없음, 광고 없음, 추적 없음",
+    "평생 Pro는 한 번 결제하면 같은 Google 계정의 모든 휴대폰에서 자동 복원",
+    "장갑을 껴도 누르기 쉬운 큰 키, 햇빛 아래 고대비 모드"
+   ],
+   "h1": "mm·m·피트·인치.",
+   "h2": "한 줄로 계산.",
+   "chips": [
+    "광고 없음",
+    "한 번 구매",
+    "오프라인"
+   ],
+   "tools": [
+    "계단·측판",
+    "서까래",
+    "재단 최적화",
+    "콘크리트"
+   ],
+   "exact": "정확한 값",
+   "calc": "계산기",
+   "privacy": "개인정보",
+   "terms": "이용약관",
+   "err": "단위가 맞지 않습니다"
+  },
+  "pl": {
+   "title": "Kalkulator budowlany",
+   "short": "Kalkulator schodów, kąt dachu, rozkrój, beton. Dla fachowca. Bez reklam.",
+   "intro": "Kalkulator budowlany dla ludzi, którzy budują, po polsku. Milimetry, centymetry, metry albo stopy i cale w jednej linii: 2,4 m + 35 cm + 1/2\" po prostu działa. Kalkulator schodów, krokwi, kąta dachu i optymalizacja rozkroju w jednej aplikacji, bez reklam i bez konta.",
+   "trades": "Dla cieśli, stolarzy, dekarzy, murarzy, wykończeniowców, wykonawców i majsterkowiczów.",
+   "note": "Wyniki mają charakter informacyjny. Sprawdź wymiary przed cięciem lub zakupem.",
+   "free": [
+    "Kalkulator z historią i 9 pamięciami, metryczny albo stopy-cale-ułamki",
+    "Uczciwe zaokrąglanie: dokładna wartość zostaje widoczna",
+    "Trójkąt prostokątny i kąt nachylenia dachu (stopnie, %, X/12), kontrola kąta prostego 3-4-5, równe rozstawy tralek i słupków"
+   ],
+   "pro": [
+    "Krokwie, narożnice, koszowe i kulawki z kątami cięcia",
+    "Kalkulator schodów: wysokość i głębokość stopnia, wykończenia, grubość stopnicy, nosek, znaczniki na policzku; schody L i U ze spocznikiem, wymiary dla każdego biegu",
+    "Bez rąk: telefon czyta znaczniki na głos",
+    "Optymalizacja rozkroju z rzazem i kilkoma długościami: co kupić i jak ciąć. Rozkrój płyt OSB, MDF, sklejki",
+    "Kalkulator betonu (płyty, fundamenty, słupy, worki), cegły i bloczki, płyty g-k, płytki, taras, farba, żwir, słupki",
+    "Kąty cięcia ukośnego, listwy i ucios złożony",
+    "PDF, widżet na ekranie głównym, projekty bez limitu"
+   ],
+   "why": [
+    "Bez konta, bez internetu, bez reklam, bez śledzenia",
+    "Pro na zawsze to jedna płatność; wraca sam na każdym telefonie z Twoim kontem Google",
+    "Duże klawisze, także w rękawicach; tryb słoneczny"
+   ],
+   "h1": "Metry, stopy i cale.",
+   "h2": "W jednej linii.",
+   "chips": [
+    "Bez reklam",
+    "Raz kupujesz",
+    "Offline"
+   ],
+   "tools": [
+    "Schody i policzek",
+    "Krokiew",
+    "Optymalizacja cięcia",
+    "Beton"
+   ],
+   "exact": "Dokładnie",
+   "calc": "Kalkulator",
+   "privacy": "Prywatność",
+   "terms": "Warunki korzystania",
+   "err": "Jednostki nie pasują"
+  },
+  "nl": {
+   "title": "Bouwcalculator & Trap",
+   "short": "Trap berekenen, dakhelling, zaaglijst en beton. Voor vakmensen. Geen reclame.",
+   "intro": "De bouwcalculator voor mensen die bouwen, in het Nederlands. Millimeters, centimeters, meters of voet en inch op één regel: 2,4 m + 35 cm + 1/2\" werkt gewoon. Trap berekenen, sporen, dakhelling en zaagoptimalisatie in één app, zonder reclame en zonder account.",
+   "trades": "Voor timmermannen, schrijnwerkers, dakdekkers, metselaars, afbouwers, aannemers en klussers.",
+   "note": "Resultaten zijn ter informatie. Controleer maten voor je zaagt of koopt.",
+   "free": [
+    "Rekenmachine met geschiedenis en 9 geheugens, metrisch of voet-inch-breuken",
+    "Eerlijk afronden: de exacte waarde blijft zichtbaar",
+    "Rechthoekige driehoek en dakhelling (graden, %, X/12), haaksheid 3-4-5, gelijke verdeling voor balusters en palen"
+   ],
+   "pro": [
+    "Sporen, hoekkepers, kilkepers en kortelingen met zaaghoeken",
+    "Trap berekenen: optrede en aantrede, afwerking, trededikte, neus, merktekens op de trapboom; L- en U-trappen met bordes, maten per trap",
+    "Handsfree: de telefoon leest de merktekens voor",
+    "Zaaglijst en zaagoptimalisatie met zaagsnede en meerdere lengtes: wat kopen en hoe zagen. Plaatzagen voor OSB, MDF en multiplex",
+    "Beton berekenen (vloer, fundering, kolom, zakken), stenen en blokken, gipsplaten, tegels, vlonder, verf, grind, stijlen",
+    "Verstekhoeken, kroonlijst en samengesteld verstek",
+    "PDF, widget op het startscherm, onbeperkt projecten"
+   ],
+   "why": [
+    "Geen account, geen internet, geen reclame, geen tracking",
+    "Pro voor altijd is één betaling en komt vanzelf terug op elke telefoon met je Google-account",
+    "Grote toetsen, ook met handschoenen; zonmodus met hoog contrast"
+   ],
+   "h1": "Millimeter en inch.",
+   "h2": "Op één regel.",
+   "chips": [
+    "Geen reclame",
+    "Eén keer kopen",
+    "Offline"
+   ],
+   "tools": [
+    "Trap en trapboom",
+    "Spoor (dakspar)",
+    "Zaagoptimalisatie",
+    "Beton"
+   ],
+   "exact": "Exact",
+   "calc": "Rekenmachine",
+   "privacy": "Privacy",
+   "terms": "Gebruiksvoorwaarden",
+   "err": "Eenheden passen niet"
+  },
+  "it": {
+   "title": "Calcolatrice edilizia",
+   "short": "Calcolo scale e pendenza tetto, tagli, calcestruzzo. Senza pubblicità.",
+   "intro": "La calcolatrice edilizia per chi costruisce, in italiano. Millimetri, centimetri, metri o piedi e pollici in una sola riga: 2,4 m + 35 cm + 1/2\" funziona. Calcolo scale, puntoni, pendenza del tetto e ottimizzazione dei tagli in un'unica app, senza pubblicità e senza account.",
+   "trades": "Per carpentieri, falegnami, lattonieri, muratori, cartongessisti, imprese e appassionati di fai da te.",
+   "note": "I risultati sono indicativi. Controlla le misure prima di tagliare o acquistare.",
+   "free": [
+    "Calcolatrice con cronologia e 9 memorie, metrica o piedi-pollici-frazioni",
+    "Arrotondamento onesto: il valore esatto resta visibile",
+    "Triangolo rettangolo e pendenza del tetto (gradi, %, X/12), controllo squadra 3-4-5, spaziatura uguale per balaustre e paletti"
+   ],
+   "pro": [
+    "Puntoni, displuvi, compluvi e travetti corti con angoli di taglio",
+    "Calcolo scale: alzata e pedata, finiture, spessore pedata, sporgenza, segni sul cosciale; scale a L e a U con pianerottolo, misure per ogni rampa",
+    "Mani libere: il telefono legge i segni ad alta voce",
+    "Ottimizzazione tagli con spessore lama e più lunghezze: cosa comprare e come tagliare. Taglio pannelli OSB, MDF, compensato",
+    "Calcolo calcestruzzo (solette, plinti, pilastri, sacchi), mattoni e blocchi, cartongesso, piastrelle, decking, pittura, ghiaia, montanti",
+    "Angoli di taglio a 45°, cornici e taglio composto",
+    "PDF, widget nella schermata Home, progetti illimitati"
+   ],
+   "why": [
+    "Nessun account, nessuna connessione, nessuna pubblicità, nessun tracciamento",
+    "Pro a vita si paga una volta e torna da solo su ogni telefono con il tuo account Google",
+    "Tasti grandi anche con i guanti; modalità sole ad alto contrasto"
+   ],
+   "h1": "Metri, piedi e pollici.",
+   "h2": "In una sola riga.",
+   "chips": [
+    "Senza pubblicità",
+    "Paghi una volta",
+    "Offline"
+   ],
+   "tools": [
+    "Scala e cosciale",
+    "Puntone",
+    "Ottimizzazione tagli",
+    "Calcestruzzo"
+   ],
+   "exact": "Esatto",
+   "calc": "Calcolatrice",
+   "privacy": "Privacy",
+   "terms": "Condizioni d'uso",
+   "err": "Le unità non corrispondono"
+  }
+ },
+ "legal": {
+  "langs": [
+   [
+    "en",
+    "English"
+   ],
+   [
+    "es",
+    "Español"
+   ],
+   [
+    "fr",
+    "Français"
+   ],
+   [
+    "de",
+    "Deutsch"
+   ],
+   [
+    "ja",
+    "日本語"
+   ],
+   [
+    "pt",
+    "Português"
+   ],
+   [
+    "tr",
+    "Türkçe"
+   ],
+   [
+    "ko",
+    "한국어"
+   ],
+   [
+    "pl",
+    "Polski"
+   ],
+   [
+    "nl",
+    "Nederlands"
+   ],
+   [
+    "it",
+    "Italiano"
+   ]
+  ],
+  "privacy": {
+   "en": [
+    "Privacy policy",
+    [
+     "Calcubrick (\"the app\") is a construction calculator for Android. This policy explains what happens to your data.",
+     "<b>No personal data is collected.</b> The app has no account, no sign-in, no analytics, no advertising, no crash reporting service and no tracking. We do not run a server for the app and we do not sell or share any data.",
+     "<b>Data on your device.</b> Calculations, the paper tape, memories, settings and projects are stored only on your phone. If you have Android device backup turned on, Android may include them in your own Google backup; we cannot read that backup.",
+     "<b>Purchases.</b> The Pro trial, the yearly plan and Pro for life are handled by Google Play Billing. Google processes your payment under its own privacy policy. The app only receives whether your Google account owns Pro; we never see your name, email or payment details.",
+     "<b>Permissions.</b> Apart from the optional microphone below, the app asks for no permissions and does not use the internet except to talk to Google Play for purchases. Reading marks aloud uses the text-to-speech engine on your phone. Sharing a result or PDF only happens when you tap Share, and goes to the app you choose.",
+     "<b>Microphone (optional).</b> Only if you tap the microphone in the calculator, Android asks once for microphone access. Your speech is turned into text by your phone's speech recognition service (for example Google), under that provider's terms. The app receives only the text, does not record or store audio and sends nothing to us. You can turn the permission off at any time in Android settings.",
+     "<b>Children.</b> The app is a tool for adults and is not directed at children.",
+     "<b>Your rights.</b> Because we hold no personal data about you, there is nothing for us to access, correct or delete. You can delete all app data at any time by clearing the app storage or uninstalling. If you email us, we use your message only to answer you and delete it when it is no longer needed.",
+     "<b>Changes.</b> If this policy changes, the new version will be published on this page with a new date."
+    ]
+   ],
+   "es": [
+    "Política de privacidad",
+    [
+     "Calcubrick (\"la app\") es una calculadora de construcción para Android. Esta política explica qué pasa con tus datos.",
+     "<b>No se recopilan datos personales.</b> Sin cuenta, sin inicio de sesión, sin analíticas, sin anuncios, sin servicio de informes de errores y sin rastreo. No tenemos servidor para la app y no vendemos ni compartimos datos.",
+     "<b>Datos en tu dispositivo.</b> Cálculos, historial, memorias, ajustes y proyectos se guardan solo en tu teléfono. Si tienes activada la copia de seguridad de Android, puede incluirlos en tu propia copia de Google; nosotros no podemos leerla.",
+     "<b>Compras.</b> La prueba Pro, el plan anual y Pro de por vida los gestiona Google Play Billing según su propia política de privacidad. La app solo sabe si tu cuenta de Google tiene Pro; nunca vemos tu nombre, correo ni datos de pago.",
+     "<b>Permisos.</b> Salvo el micrófono opcional (abajo), la app no pide permisos y solo usa internet para hablar con Google Play en las compras. La lectura en voz alta usa el motor de voz de tu teléfono. Compartir solo ocurre cuando tocas Compartir.",
+     "<b>Micrófono (opcional).</b> Solo si tocas el micrófono en la calculadora, Android pide una vez acceso al micrófono. El servicio de reconocimiento de voz de tu teléfono (por ejemplo Google) convierte tu voz en texto, según sus condiciones. La app solo recibe el texto, no graba ni guarda audio y no nos envía nada. Puedes quitar el permiso cuando quieras en los ajustes de Android.",
+     "<b>Menores.</b> La app es una herramienta para adultos y no está dirigida a niños.",
+     "<b>Tus derechos.</b> Como no tenemos datos personales tuyos, no hay nada que consultar, corregir o borrar. Puedes borrar todos los datos de la app en cualquier momento. Si nos escribes, usamos tu mensaje solo para responderte.",
+     "<b>Cambios.</b> Si esta política cambia, la nueva versión se publicará en esta página con una nueva fecha."
+    ]
+   ],
+   "fr": [
+    "Politique de confidentialité",
+    [
+     "Calcubrick (« l'appli ») est une calculatrice de chantier pour Android. Cette politique explique ce qu'il advient de tes données.",
+     "<b>Aucune donnée personnelle n'est collectée.</b> Pas de compte, pas de connexion, pas d'analytique, pas de publicité, pas de service de rapports de plantage, pas de pistage. Nous n'avons pas de serveur pour l'appli et ne vendons ni ne partageons aucune donnée.",
+     "<b>Données sur ton appareil.</b> Calculs, historique, mémoires, réglages et projets restent uniquement sur ton téléphone. Si la sauvegarde Android est activée, elle peut les inclure dans ta propre sauvegarde Google ; nous ne pouvons pas la lire.",
+     "<b>Achats.</b> L'essai Pro, l'abonnement annuel et Pro à vie passent par Google Play Billing, selon la politique de confidentialité de Google. L'appli sait seulement si ton compte Google possède Pro ; nous ne voyons jamais ton nom, ton e-mail ni tes données de paiement.",
+     "<b>Autorisations.</b> À part le micro facultatif (ci-dessous), l'appli ne demande aucune autorisation et n'utilise internet que pour Google Play lors des achats. La lecture à voix haute utilise la synthèse vocale du téléphone. Le partage n'a lieu que si tu touches Partager.",
+     "<b>Micro (facultatif).</b> Seulement si tu touches le micro dans la calculatrice, Android demande une fois l'accès au micro. Le service de reconnaissance vocale du téléphone (par exemple Google) transforme ta voix en texte, selon ses conditions. L'appli ne reçoit que le texte, n'enregistre ni ne conserve aucun son et ne nous envoie rien. Tu peux retirer l'autorisation à tout moment dans les réglages Android.",
+     "<b>Enfants.</b> L'appli est un outil pour adultes et ne s'adresse pas aux enfants.",
+     "<b>Tes droits.</b> Comme nous ne détenons aucune donnée personnelle te concernant, il n'y a rien à consulter, corriger ou effacer. Tu peux effacer toutes les données de l'appli à tout moment. Si tu nous écris, ton message sert uniquement à te répondre.",
+     "<b>Modifications.</b> En cas de changement, la nouvelle version sera publiée sur cette page avec une nouvelle date."
+    ]
+   ],
+   "de": [
+    "Datenschutzerklärung",
+    [
+     "Calcubrick („die App“) ist ein Baurechner für Android. Diese Erklärung beschreibt, was mit deinen Daten geschieht.",
+     "<b>Es werden keine personenbezogenen Daten erhoben.</b> Kein Konto, keine Anmeldung, keine Analyse, keine Werbung, kein Absturzbericht-Dienst, kein Tracking. Wir betreiben keinen Server für die App und verkaufen oder teilen keine Daten.",
+     "<b>Daten auf deinem Gerät.</b> Rechnungen, Rechenstreifen, Speicher, Einstellungen und Projekte werden nur auf deinem Handy gespeichert. Wenn die Android-Gerätesicherung aktiv ist, kann Android sie in deine eigene Google-Sicherung aufnehmen; wir können diese nicht lesen.",
+     "<b>Käufe.</b> Die Pro-Testphase, das Jahresabo und Pro auf Lebenszeit laufen über Google Play Billing; Google verarbeitet die Zahlung nach seiner eigenen Datenschutzerklärung. Die App erfährt nur, ob dein Google-Konto Pro besitzt; Name, E-Mail oder Zahlungsdaten sehen wir nie.",
+     "<b>Berechtigungen.</b> Außer dem optionalen Mikrofon (unten) fordert die App keine Berechtigungen an und nutzt das Internet nur für Käufe über Google Play. Das Vorlesen nutzt die Sprachausgabe deines Handys. Teilen passiert nur, wenn du auf Teilen tippst.",
+     "<b>Mikrofon (optional).</b> Nur wenn du im Rechner auf das Mikrofon tippst, fragt Android einmal nach dem Mikrofonzugriff. Die Spracherkennung deines Handys (z. B. Google) wandelt deine Sprache nach den Bedingungen dieses Anbieters in Text um. Die App erhält nur den Text, nimmt keinen Ton auf, speichert nichts und sendet nichts an uns. Du kannst die Berechtigung jederzeit in den Android-Einstellungen entziehen.",
+     "<b>Kinder.</b> Die App ist ein Werkzeug für Erwachsene und richtet sich nicht an Kinder.",
+     "<b>Deine Rechte (DSGVO).</b> Da wir keine personenbezogenen Daten über dich speichern, gibt es nichts auszukunften, zu berichtigen oder zu löschen. Du kannst alle App-Daten jederzeit löschen. Schreibst du uns eine E-Mail, verwenden wir sie nur zur Beantwortung (Art. 6 Abs. 1 lit. b/f DSGVO) und löschen sie, wenn sie nicht mehr benötigt wird. Du hast das Recht auf Beschwerde bei einer Datenschutz-Aufsichtsbehörde.",
+     "<b>Änderungen.</b> Ändert sich diese Erklärung, erscheint die neue Fassung mit neuem Datum auf dieser Seite."
+    ]
+   ],
+   "ja": [
+    "プライバシーポリシー",
+    [
+     "Calcubrick(以下「本アプリ」)はAndroid向けの建築計算機です。本ポリシーはデータの取り扱いを説明します。",
+     "<b>個人データは収集しません。</b>アカウント、ログイン、アクセス解析、広告、クラッシュレポートサービス、トラッキングはありません。本アプリ用のサーバーはなく、データの販売・共有も行いません。",
+     "<b>端末内のデータ。</b>計算、履歴、メモリ、設定、プロジェクトはお使いの端末内にのみ保存されます。Androidのバックアップを有効にしている場合、ご自身のGoogleバックアップに含まれることがありますが、当方は読むことができません。",
+     "<b>購入。</b>Pro体験、年額プラン、Pro買い切りはGoogle Play Billingが処理し、支払いはGoogleのプライバシーポリシーに従って扱われます。本アプリが受け取るのはGoogleアカウントがProを所有しているかどうかのみで、氏名・メール・支払い情報は当方に届きません。",
+     "<b>権限。</b>下記の任意のマイクを除き、本アプリは権限を要求せず、インターネットは購入時のGoogle Playとの通信にのみ使います。読み上げは端末の音声合成を使います。共有は「共有」をタップしたときのみ行われます。",
+     "<b>マイク(任意)。</b>計算機のマイクをタップしたときだけ、Androidがマイクへのアクセスを一度確認します。音声は端末の音声認識サービス(例:Google)がその規約に従って文字に変換します。本アプリが受け取るのは文字だけで、音声を録音・保存せず、当方には何も送信しません。権限はAndroidの設定でいつでもオフにできます。",
+     "<b>お子さま。</b>本アプリは大人向けの道具であり、お子さまを対象としていません。",
+     "<b>お客様の権利。</b>当方はお客様の個人データを保有していないため、開示・訂正・削除の対象はありません。アプリのデータはいつでも削除できます。メールをいただいた場合は返信のためだけに使用します。",
+     "<b>変更。</b>本ポリシーを変更する場合は、新しい日付とともに本ページで公開します。"
+    ]
+   ],
+   "pt": [
+    "Política de privacidade",
+    [
+     "O Calcubrick (\"o app\") é uma calculadora de obra para Android. Esta política explica o que acontece com seus dados.",
+     "<b>Nenhum dado pessoal é coletado.</b> Sem conta, sem login, sem análises, sem anúncios, sem serviço de relatório de falhas e sem rastreamento. Não temos servidor para o app e não vendemos nem compartilhamos dados.",
+     "<b>Dados no seu aparelho.</b> Cálculos, histórico, memórias, ajustes e projetos ficam só no seu celular. Se o backup do Android estiver ativo, ele pode incluí-los no seu próprio backup do Google; nós não conseguimos lê-lo.",
+     "<b>Compras.</b> O teste Pro, o plano anual e o Pro vitalício são processados pelo Google Play Billing, conforme a política de privacidade do Google. O app só sabe se a sua conta Google tem Pro; nunca vemos seu nome, e-mail ou dados de pagamento.",
+     "<b>Permissões.</b> Além do microfone opcional (abaixo), o app não pede permissões e só usa a internet para falar com o Google Play nas compras. A leitura em voz alta usa o mecanismo de voz do celular. O compartilhamento só acontece quando você toca em Compartilhar.",
+     "<b>Microfone (opcional).</b> Só se você tocar no microfone da calculadora, o Android pede uma vez acesso ao microfone. O serviço de reconhecimento de voz do celular (por exemplo Google) converte sua fala em texto, conforme os termos dele. O app recebe só o texto, não grava nem guarda áudio e não nos envia nada. Você pode retirar a permissão a qualquer momento nas configurações do Android.",
+     "<b>Crianças.</b> O app é uma ferramenta para adultos e não é direcionado a crianças.",
+     "<b>Seus direitos (LGPD/RGPD).</b> Como não temos dados pessoais seus, não há nada para acessar, corrigir ou apagar. Você pode apagar todos os dados do app a qualquer momento. Se nos escrever, usamos sua mensagem apenas para responder.",
+     "<b>Alterações.</b> Se esta política mudar, a nova versão será publicada nesta página com nova data."
+    ]
+   ],
+   "tr": [
+    "Gizlilik politikası",
+    [
+     "Calcubrick (\"uygulama\") Android için bir inşaat hesap makinesidir. Bu politika verilerine ne olduğunu açıklar.",
+     "<b>Kişisel veri toplanmaz.</b> Hesap, giriş, analitik, reklam, çökme raporu servisi ve takip yoktur. Uygulama için bir sunucumuz yoktur; hiçbir veriyi satmayız ve paylaşmayız.",
+     "<b>Cihazındaki veriler.</b> Hesaplar, kağıt şerit, hafızalar, ayarlar ve projeler yalnızca telefonunda saklanır. Android cihaz yedeklemesi açıksa Android bunları kendi Google yedeğine ekleyebilir; biz bu yedeği okuyamayız.",
+     "<b>Satın almalar.</b> Pro denemesi, yıllık plan ve ömür boyu Pro, Google Play Faturalandırma ile yapılır; ödemeyi Google kendi gizlilik politikasına göre işler. Uygulama yalnızca Google hesabının Pro sahibi olup olmadığını öğrenir; adını, e-postanı veya ödeme bilgilerini hiçbir zaman görmeyiz.",
+     "<b>İzinler.</b> Aşağıdaki isteğe bağlı mikrofon dışında uygulama hiçbir izin istemez ve interneti yalnızca satın almalarda Google Play ile konuşmak için kullanır. Sesli okuma telefonunun ses motorunu kullanır. Paylaşım yalnızca Paylaş'a dokunduğunda olur.",
+     "<b>Mikrofon (isteğe bağlı).</b> Yalnızca hesap makinesinde mikrofona dokunursan Android bir kez mikrofon izni ister. Konuşman telefonunun konuşma tanıma servisi (ör. Google) tarafından, o servisin şartlarına göre yazıya çevrilir. Uygulama yalnızca yazıyı alır, ses kaydetmez, saklamaz ve bize hiçbir şey göndermez. İzni istediğin zaman Android ayarlarından kapatabilirsin.",
+     "<b>Çocuklar.</b> Uygulama yetişkinler için bir araçtır, çocuklara yönelik değildir.",
+     "<b>Hakların (KVKK/GDPR).</b> Hakkında kişisel veri tutmadığımız için erişilecek, düzeltilecek veya silinecek bir şey yoktur. Uygulama verilerini istediğin zaman silebilirsin. Bize e-posta yazarsan mesajını yalnızca yanıt vermek için kullanırız.",
+     "<b>Değişiklikler.</b> Politika değişirse yeni sürüm yeni tarihle bu sayfada yayımlanır."
+    ]
+   ],
+   "ko": [
+    "개인정보 처리방침",
+    [
+     "Calcubrick(이하 \"앱\")은 Android용 건축 계산기입니다. 이 방침은 데이터가 어떻게 처리되는지 설명합니다.",
+     "<b>개인 데이터를 수집하지 않습니다.</b> 계정, 로그인, 분석, 광고, 오류 보고 서비스, 추적이 없습니다. 앱을 위한 서버가 없으며 어떤 데이터도 판매하거나 공유하지 않습니다.",
+     "<b>기기 안의 데이터.</b> 계산, 기록, 메모리, 설정, 프로젝트는 휴대폰에만 저장됩니다. Android 기기 백업을 켠 경우 본인의 Google 백업에 포함될 수 있으며, 저희는 그 백업을 읽을 수 없습니다.",
+     "<b>구매.</b> Pro 체험, 연간 플랜, 평생 Pro는 Google Play 결제가 처리하며 Google의 개인정보처리방침이 적용됩니다. 앱은 Google 계정이 Pro를 보유했는지만 알 수 있고, 이름·이메일·결제 정보는 저희에게 전달되지 않습니다.",
+     "<b>권한.</b> 아래의 선택적 마이크를 제외하면 앱은 권한을 요청하지 않으며 인터넷은 구매 시 Google Play와 통신할 때만 사용합니다. 소리 내어 읽기는 휴대폰의 음성 엔진을 사용합니다. 공유는 공유를 누를 때만 이루어집니다.",
+     "<b>마이크(선택).</b> 계산기에서 마이크를 누를 때만 Android가 마이크 권한을 한 번 요청합니다. 음성은 휴대폰의 음성 인식 서비스(예: Google)가 해당 약관에 따라 텍스트로 바꿉니다. 앱은 텍스트만 받으며 오디오를 녹음·저장하지 않고 저희에게 아무것도 보내지 않습니다. 권한은 Android 설정에서 언제든 끌 수 있습니다.",
+     "<b>아동.</b> 앱은 성인을 위한 도구이며 아동을 대상으로 하지 않습니다.",
+     "<b>이용자의 권리.</b> 저희는 이용자의 개인 데이터를 보유하지 않으므로 열람·정정·삭제할 대상이 없습니다. 앱 데이터는 언제든 삭제할 수 있습니다. 이메일을 보내시면 답변에만 사용합니다.",
+     "<b>변경.</b> 방침이 바뀌면 새 날짜와 함께 이 페이지에 게시합니다."
+    ]
+   ],
+   "pl": [
+    "Polityka prywatności",
+    [
+     "Calcubrick („aplikacja”) to kalkulator budowlany na Androida. Ta polityka wyjaśnia, co dzieje się z Twoimi danymi.",
+     "<b>Nie zbieramy danych osobowych.</b> Bez konta, logowania, analityki, reklam, usługi raportów błędów i śledzenia. Nie mamy serwera dla aplikacji i nie sprzedajemy ani nie udostępniamy danych.",
+     "<b>Dane na urządzeniu.</b> Obliczenia, taśma, pamięci, ustawienia i projekty są zapisane tylko w telefonie. Jeśli kopia zapasowa Androida jest włączona, może je dołączyć do Twojej kopii Google; my nie możemy jej odczytać.",
+     "<b>Zakupy.</b> Okres próbny Pro, plan roczny i Pro na zawsze obsługuje Google Play Billing zgodnie z polityką prywatności Google. Aplikacja wie tylko, czy Twoje konto Google ma Pro; nigdy nie widzimy imienia, e-maila ani danych płatności.",
+     "<b>Uprawnienia.</b> Poza opcjonalnym mikrofonem (niżej) aplikacja nie prosi o uprawnienia i korzysta z internetu tylko przy zakupach w Google Play. Czytanie na głos używa syntezatora mowy telefonu. Udostępnianie następuje tylko po dotknięciu Udostępnij.",
+     "<b>Mikrofon (opcjonalnie).</b> Tylko gdy dotkniesz mikrofonu w kalkulatorze, Android raz poprosi o dostęp do mikrofonu. Usługa rozpoznawania mowy w telefonie (np. Google) zamienia mowę na tekst na swoich warunkach. Aplikacja otrzymuje tylko tekst, nie nagrywa ani nie przechowuje dźwięku i nic nam nie wysyła. Uprawnienie możesz wyłączyć w każdej chwili w ustawieniach Androida.",
+     "<b>Dzieci.</b> Aplikacja jest narzędziem dla dorosłych i nie jest skierowana do dzieci.",
+     "<b>Twoje prawa (RODO).</b> Ponieważ nie przechowujemy Twoich danych osobowych, nie ma czego udostępniać, poprawiać ani usuwać. Możesz w każdej chwili usunąć dane aplikacji. Jeśli do nas napiszesz, używamy wiadomości tylko do odpowiedzi. Masz prawo złożyć skargę do organu nadzorczego.",
+     "<b>Zmiany.</b> Jeśli polityka się zmieni, nowa wersja pojawi się na tej stronie z nową datą."
+    ]
+   ],
+   "nl": [
+    "Privacybeleid",
+    [
+     "Calcubrick („de app”) is een bouwcalculator voor Android. Dit beleid legt uit wat er met je gegevens gebeurt.",
+     "<b>Er worden geen persoonsgegevens verzameld.</b> Geen account, geen inloggen, geen analyse, geen advertenties, geen crashrapportagedienst en geen tracking. We hebben geen server voor de app en verkopen of delen geen gegevens.",
+     "<b>Gegevens op je toestel.</b> Berekeningen, rekenstrook, geheugens, instellingen en projecten staan alleen op je telefoon. Als Android-back-up aanstaat, kan Android ze opnemen in je eigen Google-back-up; wij kunnen die niet lezen.",
+     "<b>Aankopen.</b> De Pro-proefperiode, het jaarabonnement en Pro voor altijd lopen via Google Play Billing, volgens het privacybeleid van Google. De app weet alleen of je Google-account Pro heeft; we zien nooit je naam, e-mail of betaalgegevens.",
+     "<b>Rechten.</b> Behalve de optionele microfoon (hieronder) vraagt de app geen rechten en gebruikt internet alleen voor aankopen via Google Play. Voorlezen gebruikt de spraakfunctie van je telefoon. Delen gebeurt alleen als je op Delen tikt.",
+     "<b>Microfoon (optioneel).</b> Alleen als je in de rekenmachine op de microfoon tikt, vraagt Android één keer om microfoontoegang. De spraakherkenning van je telefoon (bijvoorbeeld Google) zet je spraak om in tekst, onder de voorwaarden van die dienst. De app ontvangt alleen de tekst, neemt geen geluid op, bewaart niets en stuurt ons niets. Je kunt de toestemming altijd uitzetten in de Android-instellingen.",
+     "<b>Kinderen.</b> De app is gereedschap voor volwassenen en niet gericht op kinderen.",
+     "<b>Jouw rechten (AVG).</b> Omdat we geen persoonsgegevens over je bewaren, valt er niets in te zien, te corrigeren of te wissen. Je kunt alle app-gegevens altijd wissen. Als je ons mailt, gebruiken we je bericht alleen om te antwoorden. Je hebt het recht een klacht in te dienen bij een toezichthouder.",
+     "<b>Wijzigingen.</b> Als dit beleid verandert, verschijnt de nieuwe versie met een nieuwe datum op deze pagina."
+    ]
+   ],
+   "it": [
+    "Informativa sulla privacy",
+    [
+     "Calcubrick (\"l'app\") è una calcolatrice edilizia per Android. Questa informativa spiega cosa succede ai tuoi dati.",
+     "<b>Non raccogliamo dati personali.</b> Nessun account, nessun accesso, nessuna analisi, nessuna pubblicità, nessun servizio di segnalazione arresti anomali e nessun tracciamento. Non abbiamo server per l'app e non vendiamo né condividiamo dati.",
+     "<b>Dati sul tuo dispositivo.</b> Calcoli, nastro, memorie, impostazioni e progetti restano solo sul telefono. Se il backup di Android è attivo, può includerli nel tuo backup Google; noi non possiamo leggerlo.",
+     "<b>Acquisti.</b> La prova Pro, il piano annuale e Pro per sempre sono gestiti da Google Play Billing secondo l'informativa di Google. L'app sa solo se il tuo account Google possiede Pro; non vediamo mai nome, email o dati di pagamento.",
+     "<b>Permessi.</b> A parte il microfono facoltativo (sotto), l'app non chiede permessi e usa internet solo per gli acquisti con Google Play. La lettura ad alta voce usa la sintesi vocale del telefono. La condivisione avviene solo se tocchi Condividi.",
+     "<b>Microfono (facoltativo).</b> Solo se tocchi il microfono nella calcolatrice, Android chiede una volta l'accesso al microfono. Il servizio di riconoscimento vocale del telefono (ad esempio Google) trasforma la voce in testo secondo i propri termini. L'app riceve solo il testo, non registra né conserva audio e non ci invia nulla. Puoi revocare il permesso in qualsiasi momento nelle impostazioni di Android.",
+     "<b>Minori.</b> L'app è uno strumento per adulti e non è rivolta ai bambini.",
+     "<b>I tuoi diritti (GDPR).</b> Poiché non conserviamo dati personali su di te, non c'è nulla da consultare, correggere o cancellare. Puoi cancellare i dati dell'app in qualsiasi momento. Se ci scrivi, usiamo il messaggio solo per risponderti. Hai il diritto di proporre reclamo a un'autorità di controllo.",
+     "<b>Modifiche.</b> Se l'informativa cambia, la nuova versione sarà pubblicata su questa pagina con una nuova data."
+    ]
+   ]
+  },
+  "terms": {
+   "en": [
+    "Terms of use",
+    [
+     "<b>Licence.</b> You may install and use the app on your own devices for personal and professional work. You may not resell, decompile for redistribution, or publish the app as your own.",
+     "<b>Free and Pro.</b> The calculator is free without limits. Pro tools need the 7-day free trial (no card), the yearly plan or Pro for life. The yearly plan renews automatically until you cancel it in Google Play. Pro for life is a one-time purchase and is restored on any phone with the same Google account.",
+     "<b>Payments and refunds.</b> All payments are processed by Google Play under Google's terms. Refunds follow Google Play's refund policy and your statutory rights; contact us if something went wrong and we will help.",
+     "<b>Results.</b> Results are for information. They depend on the values you enter. Always check measurements before cutting, ordering or building. The app does not perform structural design, does not replace an engineer, architect or the rules that apply where you build, and does not certify compliance with any building code.",
+     "<b>Liability.</b> We are liable without limitation for intent and gross negligence and as required by mandatory law. Otherwise, to the extent the law allows, we are not liable for indirect damage such as wasted material or lost profit caused by wrong inputs or by not checking results.",
+     "<b>Changes and law.</b> We may update the app and these terms; the date on this page shows the current version. German law applies, without prejudice to the mandatory consumer protection law of your country of residence."
+    ]
+   ],
+   "es": [
+    "Condiciones de uso",
+    [
+     "<b>Licencia.</b> Puedes instalar y usar la app en tus propios dispositivos para trabajo personal y profesional. No puedes revenderla, descompilarla para redistribuirla ni publicarla como propia.",
+     "<b>Gratis y Pro.</b> La calculadora es gratis y sin límites. Las herramientas Pro requieren la prueba gratuita de 7 días (sin tarjeta), el plan anual o Pro de por vida. El plan anual se renueva automáticamente hasta que lo canceles en Google Play. Pro de por vida es un pago único y se restaura en cualquier teléfono con la misma cuenta de Google.",
+     "<b>Pagos y reembolsos.</b> Todos los pagos los procesa Google Play según sus condiciones. Los reembolsos siguen la política de Google Play y tus derechos legales; escríbenos si algo salió mal y te ayudamos.",
+     "<b>Resultados.</b> Los resultados son informativos y dependen de los valores que introduces. Verifica siempre las medidas antes de cortar, pedir material o construir. La app no hace cálculo estructural, no sustituye a un ingeniero, arquitecto ni a las normas del lugar donde construyes y no certifica el cumplimiento de ningún código.",
+     "<b>Responsabilidad.</b> Respondemos sin límite por dolo y culpa grave y cuando lo exija la ley. En lo demás, en la medida que la ley lo permita, no respondemos por daños indirectos como material desperdiciado o lucro cesante por datos erróneos o por no verificar resultados.",
+     "<b>Cambios y ley.</b> Podemos actualizar la app y estas condiciones; la fecha de esta página indica la versión vigente. Se aplica la ley alemana, sin perjuicio de las normas imperativas de protección al consumidor de tu país."
+    ]
+   ],
+   "fr": [
+    "Conditions d'utilisation",
+    [
+     "<b>Licence.</b> Tu peux installer et utiliser l'appli sur tes propres appareils pour un usage personnel et professionnel. Tu ne peux pas la revendre, la décompiler pour la redistribuer ni la publier comme la tienne.",
+     "<b>Gratuit et Pro.</b> La calculatrice est gratuite et sans limite. Les outils Pro nécessitent l'essai gratuit de 7 jours (sans carte), l'abonnement annuel ou Pro à vie. L'abonnement annuel se renouvelle automatiquement jusqu'à résiliation dans Google Play. Pro à vie est un achat unique, restauré sur tout téléphone avec le même compte Google.",
+     "<b>Paiements et remboursements.</b> Tous les paiements passent par Google Play selon ses conditions. Les remboursements suivent la politique de Google Play et tes droits légaux ; écris-nous en cas de problème.",
+     "<b>Résultats.</b> Les résultats sont indicatifs et dépendent des valeurs saisies. Vérifie toujours les mesures avant de couper, commander ou construire. L'appli ne fait pas de calcul de structure, ne remplace ni un ingénieur, ni un architecte, ni les règles applicables, et ne certifie la conformité à aucune norme.",
+     "<b>Responsabilité.</b> Nous répondons sans limite en cas de faute intentionnelle ou lourde et lorsque la loi l'impose. Pour le reste, dans la mesure permise par la loi, nous ne répondons pas des dommages indirects (matériaux perdus, manque à gagner) dus à des saisies erronées ou à l'absence de vérification.",
+     "<b>Modifications et droit applicable.</b> Nous pouvons mettre à jour l'appli et ces conditions ; la date de cette page indique la version en vigueur. Le droit allemand s'applique, sans préjudice des règles impératives de protection des consommateurs de ton pays."
+    ]
+   ],
+   "de": [
+    "Nutzungsbedingungen",
+    [
+     "<b>Lizenz.</b> Du darfst die App auf deinen eigenen Geräten privat und beruflich installieren und nutzen. Weiterverkauf, Dekompilieren zur Weitergabe oder Veröffentlichung als eigene App sind nicht erlaubt.",
+     "<b>Kostenlos und Pro.</b> Der Rechner ist ohne Einschränkung kostenlos. Die Pro-Werkzeuge erfordern die 7-tägige Testphase (ohne Karte), das Jahresabo oder Pro auf Lebenszeit. Das Jahresabo verlängert sich automatisch, bis du es in Google Play kündigst. Pro auf Lebenszeit ist ein Einmalkauf und wird auf jedem Handy mit demselben Google-Konto wiederhergestellt.",
+     "<b>Zahlungen und Erstattungen.</b> Alle Zahlungen wickelt Google Play nach seinen Bedingungen ab. Erstattungen richten sich nach den Richtlinien von Google Play und deinen gesetzlichen Rechten (einschließlich Widerrufsrecht); schreib uns, wenn etwas schiefgeht.",
+     "<b>Ergebnisse.</b> Ergebnisse dienen zur Information und hängen von deinen Eingaben ab. Prüfe Maße immer vor dem Zuschneiden, Bestellen oder Bauen. Die App ersetzt keine Statik, keinen Ingenieur oder Architekten und nicht die örtlichen Vorschriften (z. B. Landesbauordnung, DIN) und bestätigt keine Normkonformität.",
+     "<b>Haftung.</b> Wir haften unbeschränkt bei Vorsatz und grober Fahrlässigkeit sowie nach zwingendem Recht (z. B. Produkthaftungsgesetz). Bei leichter Fahrlässigkeit haften wir nur für die Verletzung wesentlicher Pflichten und begrenzt auf den vorhersehbaren, typischen Schaden.",
+     "<b>Änderungen und Recht.</b> Wir können die App und diese Bedingungen aktualisieren; das Datum auf dieser Seite zeigt die gültige Fassung. Es gilt deutsches Recht; zwingende Verbraucherschutzvorschriften deines Wohnsitzlandes bleiben unberührt."
+    ]
+   ],
+   "ja": [
+    "利用規約",
+    [
+     "<b>ライセンス。</b>本アプリはご自身の端末で個人・業務のために利用できます。再販売、再配布目的の逆コンパイル、自作としての公開はできません。",
+     "<b>無料とPro。</b>計算機は無制限で無料です。Pro機能には7日間の無料体験(カード不要)、年額プラン、またはPro買い切りが必要です。年額プランはGoogle Playで解約するまで自動更新されます。Pro買い切りは一度の支払いで、同じGoogleアカウントの端末で復元されます。",
+     "<b>支払いと返金。</b>支払いはすべてGoogle Playの規約に基づき処理されます。返金はGoogle Playの返金ポリシーと法定の権利に従います。問題があればご連絡ください。",
+     "<b>計算結果。</b>結果は参考値であり、入力値に依存します。切断・発注・施工の前に必ず寸法を確認してください。本アプリは構造計算を行わず、建築士・技術者や現地の法令(建築基準法等)に代わるものではなく、いかなる基準への適合も保証しません。",
+     "<b>責任。</b>故意・重過失の場合および法令上必要な場合を除き、法令が許す範囲で、誤入力や確認不足による材料の無駄や逸失利益などの間接損害について責任を負いません。",
+     "<b>変更と準拠法。</b>本アプリと本規約は更新されることがあり、本ページの日付が最新版を示します。準拠法はドイツ法としますが、お住まいの国の強行的な消費者保護規定は妨げられません。"
+    ]
+   ],
+   "pt": [
+    "Termos de uso",
+    [
+     "<b>Licença.</b> Você pode instalar e usar o app nos seus próprios aparelhos para uso pessoal e profissional. Não pode revendê-lo, descompilá-lo para redistribuição nem publicá-lo como seu.",
+     "<b>Grátis e Pro.</b> A calculadora é grátis e sem limites. As ferramentas Pro exigem o teste grátis de 7 dias (sem cartão), o plano anual ou o Pro vitalício. O plano anual renova automaticamente até você cancelar no Google Play. O Pro vitalício é pagamento único e é restaurado em qualquer celular com a mesma conta Google.",
+     "<b>Pagamentos e reembolsos.</b> Todos os pagamentos são processados pelo Google Play conforme os termos do Google. Reembolsos seguem a política do Google Play e seus direitos legais; fale conosco se algo der errado.",
+     "<b>Resultados.</b> Os resultados são informativos e dependem dos valores informados. Confira sempre as medidas antes de cortar, comprar ou construir. O app não faz cálculo estrutural, não substitui engenheiro, arquiteto ou as normas locais (ex.: ABNT) e não certifica conformidade com nenhuma norma.",
+     "<b>Responsabilidade.</b> Respondemos sem limite por dolo e culpa grave e quando a lei exigir. No restante, na medida permitida por lei, não respondemos por danos indiretos, como material perdido ou lucros cessantes, causados por dados errados ou falta de conferência.",
+     "<b>Alterações e lei.</b> Podemos atualizar o app e estes termos; a data desta página indica a versão em vigor. Aplica-se a lei alemã, sem prejuízo das normas obrigatórias de defesa do consumidor do seu país."
+    ]
+   ],
+   "tr": [
+    "Kullanım şartları",
+    [
+     "<b>Lisans.</b> Uygulamayı kendi cihazlarına kurup kişisel ve mesleki işlerinde kullanabilirsin. Yeniden satmak, dağıtmak için kaynak koda çevirmek veya kendi uygulaman gibi yayımlamak yasaktır.",
+     "<b>Ücretsiz ve Pro.</b> Hesap makinesi sınırsız ücretsizdir. Pro araçlar için 7 günlük ücretsiz deneme (kart yok), yıllık plan veya ömür boyu Pro gerekir. Yıllık plan, Google Play'den iptal edene kadar kendiliğinden yenilenir. Ömür boyu Pro tek seferlik ödemedir ve aynı Google hesabındaki her telefonda geri gelir.",
+     "<b>Ödeme ve iade.</b> Tüm ödemeleri Google Play kendi şartlarına göre işler. İadeler Google Play iade politikasına ve yasal haklarına tabidir; bir sorun olursa bize yaz, yardımcı oluruz.",
+     "<b>Sonuçlar.</b> Sonuçlar bilgi amaçlıdır ve girdiğin değerlere bağlıdır. Kesmeden, sipariş vermeden veya yapmadan önce ölçüleri mutlaka kontrol et. Uygulama statik hesap yapmaz; mühendisin, mimarın veya yerel yönetmeliklerin (ör. TBDY, imar yönetmeliği) yerini tutmaz ve hiçbir yönetmeliğe uygunluk onayı vermez.",
+     "<b>Sorumluluk.</b> Kast ve ağır ihmalde ve kanunun zorunlu kıldığı hâllerde sınırsız sorumluyuz. Bunun dışında, kanunun izin verdiği ölçüde, hatalı giriş veya sonuçların kontrol edilmemesinden doğan fire malzeme ya da kâr kaybı gibi dolaylı zararlardan sorumlu değiliz.",
+     "<b>Değişiklik ve hukuk.</b> Uygulamayı ve bu şartları güncelleyebiliriz; bu sayfadaki tarih geçerli sürümü gösterir. Alman hukuku uygulanır; yaşadığın ülkenin zorunlu tüketici koruma hükümleri saklıdır."
+    ]
+   ],
+   "ko": [
+    "이용약관",
+    [
+     "<b>라이선스.</b> 본인의 기기에 앱을 설치해 개인 및 업무용으로 사용할 수 있습니다. 재판매, 재배포를 위한 디컴파일, 본인 앱으로 게시하는 것은 금지됩니다.",
+     "<b>무료와 Pro.</b> 계산기는 제한 없이 무료입니다. Pro 도구는 7일 무료 체험(카드 없음), 연간 플랜 또는 평생 Pro가 필요합니다. 연간 플랜은 Google Play에서 해지할 때까지 자동 갱신됩니다. 평생 Pro는 1회 결제이며 같은 Google 계정의 모든 휴대폰에서 복원됩니다.",
+     "<b>결제와 환불.</b> 모든 결제는 Google Play 약관에 따라 처리됩니다. 환불은 Google Play 환불 정책과 법적 권리를 따릅니다. 문제가 있으면 연락 주세요.",
+     "<b>결과.</b> 결과는 참고용이며 입력값에 따라 달라집니다. 자르기, 주문, 시공 전에 반드시 치수를 확인하세요. 앱은 구조 계산을 하지 않으며 엔지니어·건축가나 현지 법규(건축법 등)를 대신하지 않고 어떤 기준 적합성도 보증하지 않습니다.",
+     "<b>책임.</b> 고의·중과실 및 법이 요구하는 경우를 제외하고, 법이 허용하는 범위에서 잘못된 입력이나 결과 미확인으로 인한 자재 낭비, 이익 손실 등 간접 손해에 대해 책임지지 않습니다.",
+     "<b>변경과 준거법.</b> 앱과 약관은 업데이트될 수 있으며 이 페이지의 날짜가 현재 버전을 나타냅니다. 독일 법을 따르되, 거주 국가의 강행 소비자보호 규정은 영향을 받지 않습니다."
+    ]
+   ],
+   "pl": [
+    "Warunki korzystania",
+    [
+     "<b>Licencja.</b> Możesz instalować i używać aplikacji na własnych urządzeniach do pracy prywatnej i zawodowej. Nie możesz jej odsprzedawać, dekompilować w celu dalszej dystrybucji ani publikować jako własnej.",
+     "<b>Za darmo i Pro.</b> Kalkulator jest darmowy bez limitów. Narzędzia Pro wymagają 7-dniowego okresu próbnego (bez karty), planu rocznego lub Pro na zawsze. Plan roczny odnawia się automatycznie, dopóki nie anulujesz go w Google Play. Pro na zawsze to jednorazowa płatność, przywracana na każdym telefonie z tym samym kontem Google.",
+     "<b>Płatności i zwroty.</b> Wszystkie płatności obsługuje Google Play na swoich warunkach. Zwroty podlegają zasadom Google Play i Twoim ustawowym prawom; napisz do nas, jeśli coś poszło nie tak.",
+     "<b>Wyniki.</b> Wyniki mają charakter informacyjny i zależą od wprowadzonych wartości. Zawsze sprawdzaj wymiary przed cięciem, zamówieniem lub budową. Aplikacja nie wykonuje obliczeń konstrukcyjnych, nie zastępuje inżyniera, architekta ani przepisów (np. Prawa budowlanego, warunków technicznych) i nie potwierdza zgodności z żadną normą.",
+     "<b>Odpowiedzialność.</b> Odpowiadamy bez ograniczeń za winę umyślną i rażące niedbalstwo oraz tam, gdzie wymaga tego prawo. Poza tym, w zakresie dozwolonym przez prawo, nie odpowiadamy za szkody pośrednie, np. zmarnowany materiał lub utracone zyski, wynikające z błędnych danych lub braku sprawdzenia wyników.",
+     "<b>Zmiany i prawo.</b> Możemy aktualizować aplikację i te warunki; data na tej stronie wskazuje obowiązującą wersję. Obowiązuje prawo niemieckie, bez uszczerbku dla bezwzględnie obowiązujących przepisów ochrony konsumentów Twojego kraju."
+    ]
+   ],
+   "nl": [
+    "Gebruiksvoorwaarden",
+    [
+     "<b>Licentie.</b> Je mag de app op je eigen toestellen installeren en gebruiken voor privé en werk. Doorverkopen, decompileren voor verspreiding of publiceren als eigen app is niet toegestaan.",
+     "<b>Gratis en Pro.</b> De rekenmachine is gratis zonder limieten. Pro-gereedschap vraagt de gratis proefperiode van 7 dagen (zonder creditcard), het jaarabonnement of Pro voor altijd. Het jaarabonnement verlengt automatisch tot je het in Google Play opzegt. Pro voor altijd is één betaling en wordt hersteld op elke telefoon met hetzelfde Google-account.",
+     "<b>Betalingen en terugbetalingen.</b> Alle betalingen lopen via Google Play onder de voorwaarden van Google. Terugbetalingen volgen het beleid van Google Play en je wettelijke rechten; mail ons als er iets misgaat.",
+     "<b>Resultaten.</b> Resultaten zijn ter informatie en hangen af van je invoer. Controleer maten altijd voor je zaagt, bestelt of bouwt. De app maakt geen constructieberekening, vervangt geen constructeur, architect of lokale regels (zoals het Bouwbesluit/Bbl) en bevestigt geen naleving van normen.",
+     "<b>Aansprakelijkheid.</b> We zijn onbeperkt aansprakelijk bij opzet en grove nalatigheid en waar de wet dat vereist. Verder zijn we, voor zover de wet dat toestaat, niet aansprakelijk voor indirecte schade zoals verspild materiaal of gederfde winst door verkeerde invoer of het niet controleren van resultaten.",
+     "<b>Wijzigingen en recht.</b> We kunnen de app en deze voorwaarden bijwerken; de datum op deze pagina toont de geldende versie. Duits recht is van toepassing, onverminderd de dwingende consumentenbescherming van je woonland."
+    ]
+   ],
+   "it": [
+    "Condizioni d'uso",
+    [
+     "<b>Licenza.</b> Puoi installare e usare l'app sui tuoi dispositivi per lavoro personale e professionale. Non puoi rivenderla, decompilarla per ridistribuirla né pubblicarla come tua.",
+     "<b>Gratis e Pro.</b> La calcolatrice è gratuita senza limiti. Gli strumenti Pro richiedono la prova gratuita di 7 giorni (senza carta), il piano annuale o Pro per sempre. Il piano annuale si rinnova automaticamente finché non lo annulli in Google Play. Pro per sempre è un pagamento unico, ripristinato su ogni telefono con lo stesso account Google.",
+     "<b>Pagamenti e rimborsi.</b> Tutti i pagamenti sono gestiti da Google Play secondo le sue condizioni. I rimborsi seguono le regole di Google Play e i tuoi diritti di legge; scrivici se qualcosa va storto.",
+     "<b>Risultati.</b> I risultati sono indicativi e dipendono dai valori inseriti. Controlla sempre le misure prima di tagliare, ordinare o costruire. L'app non esegue calcoli strutturali, non sostituisce ingegnere, architetto o le norme locali (es. NTC) e non certifica la conformità ad alcuna norma.",
+     "<b>Responsabilità.</b> Rispondiamo senza limiti per dolo e colpa grave e ove la legge lo imponga. Per il resto, nei limiti di legge, non rispondiamo di danni indiretti come materiale sprecato o mancato guadagno dovuti a dati errati o a mancato controllo dei risultati.",
+     "<b>Modifiche e legge.</b> Possiamo aggiornare l'app e queste condizioni; la data di questa pagina indica la versione in vigore. Si applica la legge tedesca, fatte salve le norme imperative di tutela dei consumatori del tuo paese."
+    ]
+   ]
+  },
+  "updated": {
+   "en": "Last updated",
+   "es": "Última actualización",
+   "fr": "Dernière mise à jour",
+   "de": "Stand",
+   "ja": "最終更新",
+   "pt": "Última atualização",
+   "tr": "Son güncelleme",
+   "ko": "최종 업데이트",
+   "pl": "Ostatnia aktualizacja",
+   "nl": "Laatst bijgewerkt",
+   "it": "Ultimo aggiornamento"
+  },
+  "contact": {
+   "en": "Contact",
+   "es": "Contacto",
+   "fr": "Contact",
+   "de": "Kontakt / Verantwortlicher",
+   "ja": "お問い合わせ",
+   "pt": "Contato",
+   "tr": "İletişim",
+   "ko": "문의",
+   "pl": "Kontakt",
+   "nl": "Contact",
+   "it": "Contatti"
+  }
+ }
+}
