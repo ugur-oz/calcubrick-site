@@ -27,17 +27,3 @@ WEB = {
 'nl': '<b>Deze website.</b> De site plaatst geen cookies en gebruikt geen analyse; de rekenmachine op de startpagina draait in je browser en verstuurt niets. De site staat op GitHub Pages. GitHub (GitHub, Inc., VS) ontvangt je IP-adres wanneer je een pagina opent en kan dat vastleggen voor de beveiliging; zie {gh}.',
 'it': '<b>Questo sito.</b> Il sito non usa cookie né strumenti di analisi; la calcolatrice nella pagina iniziale funziona nel tuo browser e non invia nulla. Il sito è ospitato su GitHub Pages. GitHub (GitHub, Inc., USA) riceve il tuo indirizzo IP quando apri una pagina e può registrarlo per motivi di sicurezza; vedi {gh}.',
 }
-# Contact line until there is a support email. Issues are public.
-ISSUE = {
-'en': 'write to us on {i}. Messages there are public, so please leave out personal data.',
-'es': 'escríbenos en {i}. Los mensajes son públicos, así que no incluyas datos personales.',
-'fr': 'écris-nous sur {i}. Les messages y sont publics, n\'indique donc pas de données personnelles.',
-'de': 'schreib uns auf {i}. Nachrichten dort sind öffentlich, gib also keine persönlichen Daten an.',
-'ja': '{i}からご連絡ください。投稿は公開されるため、個人情報は書かないでください。',
-'pt': 'escreva para nós no {i}. As mensagens são públicas, então não inclua dados pessoais.',
-'tr': 'bize {i} üzerinden yaz. Oradaki mesajlar herkese açıktır, kişisel bilgi yazma.',
-'ko': '{i}에 글을 남겨 주세요. 글은 공개되므로 개인정보는 적지 마세요.',
-'pl': 'napisz do nas na {i}. Wiadomości są tam publiczne, więc nie podawaj danych osobowych.',
-'nl': 'schrijf ons op {i}. Berichten daar zijn openbaar, dus laat persoonsgegevens weg.',
-'it': 'scrivici su {i}. I messaggi sono pubblici, quindi non inserire dati personali.',
-}
