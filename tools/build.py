@@ -3,6 +3,7 @@ import html, json, os, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
 from strings import S, WEB
+from tour import SHOTS, T
 
 BASE = 'https://ugur-oz.github.io/calcubrick-site/'
 UPDATED = '2026-12-25'
@@ -69,17 +70,15 @@ def home(c):
     up = '' if c == 'en' else '../'
     url = BASE + path(c)
     alt = ''.join(f'<link rel="alternate" hreflang="{k}" href="{BASE}{path(k)}">\n' for k, _ in LANGS) + f'<link rel="alternate" hreflang="x-default" href="{BASE}">\n'
-    con = 6 if c == 'en' else 4                      # index of the concrete line
-    feats = [('stairs', p['pro'][1]), ('rafter', p['pro'][0]), ('cutlist', p['pro'][3]), ('concrete', p['pro'][con])]
-    rest = [x for x in p['pro'] if x not in [f[1] for f in feats]]
-    cards = ''.join(f'''<article class="tool"><h3>{e(t)}</h3><p>{e(txt)}</p><img src="{up}assets/shots/{c}-{k}.webp" width="540" height="860" loading="lazy" alt="{e(t)}"></article>
-''' for t, (k, txt) in zip(p['tools'], feats))
+    what_h, what, rows = T[c]
+    tour = ''.join(f'''<article class="step"><img src="{up}assets/shots/{c}-{k}.webp" width="540" height="860" loading="lazy" alt="Calcubrick: {e(t)}"><div><h3>{e(t)}</h3><p>{e(txt)}</p>{ul(li)}</div></article>
+''' for k, (t, txt, li) in zip(SHOTS, rows))
     ex = examples(c)
     chips = ''.join(f'<button type="button" data-ex="{e(x)}">{e(x.replace("*", "×").replace("/ 3", "÷ 3").replace("/ 4", "÷ 4"))}</button>' for x in ex)
     cta = f'<a class="cta" href="{PLAY_URL}">Google Play</a>' if PLAY_URL else f'<span class="soon">{e(s["soon"])}</span>'
     title = f'Calcubrick: {p["title"]}'
     ld = json.dumps({'@context': 'https://schema.org', '@type': 'MobileApplication', 'name': 'Calcubrick', 'operatingSystem': 'Android',
-                     'applicationCategory': 'UtilitiesApplication', 'url': url, 'description': p['short'], 'inLanguage': [k for k, _ in LANGS]}, ensure_ascii=False)
+                     'applicationCategory': 'UtilitiesApplication', 'url': url, 'description': p['short'], 'screenshot': [f'{BASE}assets/shots/{c}-{k}.webp' for k in SHOTS], 'inLanguage': [k for k, _ in LANGS]}, ensure_ascii=False)
     out = head(c, title, p['short'], url, up, alt, c) + f'''<body>
 <header class="hero"><div class="wrap">
 <div class="bar"><a class="brand" href="./"><img src="{up}assets/icon-180.png" width="36" height="36" alt="">Calcubrick</a>{cta}</div>
@@ -98,11 +97,12 @@ def home(c):
 <figure class="tape"><figcaption class="wrap">{e(s['tape'])}</figcaption><svg id="tape" role="img" aria-label="{e(s['tape'])}" height="92" width="100%"></svg></figure>
 </header>
 <main>
-<section class="wrap"><h2>{e(s['tools'])}</h2><div class="tools">
-{cards}</div></section>
+<section class="wrap what"><h2>{e(what_h)}</h2><p>{e(what)}</p></section>
+<section class="wrap tour"><h2>{e(s['tools'])}</h2>
+{tour}</section>
 <section class="plans"><div class="wrap two">
 <div><h2>{e(s['free'])}</h2>{ul(p['free'])}</div>
-<div><h2>{e(s['pro'])}</h2><p class="sub">{e(s['prosub'])}</p>{ul(rest)}</div>
+<div><h2>{e(s['pro'])}</h2><p class="sub">{e(s['prosub'])}</p>{ul(p['pro'])}</div>
 </div></section>
 <section class="wrap why"><h2>{e(s['why'])}</h2>{ul(p['why'])}<p class="trades">{e(p['trades'])}</p></section>
 </main>
@@ -111,7 +111,7 @@ def home(c):
 </body></html>
 '''
     d = os.path.join(ROOT, path(c)); os.makedirs(d, exist_ok=True)
-    open(os.path.join(d, 'index.html'), 'w', encoding='utf-8').write(out)
+    open(os.path.join(d, 'index.html'), 'w', encoding='utf-8', newline='\n').write(out)
 
 def legal(kind, title):
     L = C['legal']; parts = []
@@ -127,7 +127,7 @@ def legal(kind, title):
 <footer class="foot"><div class="wrap"><p class="legal"><a href="./">Calcubrick</a> <a href="{other}.html">{'Terms of use' if other == 'terms' else 'Privacy policy'}</a> <a href="impressum.html">{imprint_label('en')}</a></p></div></footer>
 </body></html>
 '''
-    open(os.path.join(ROOT, kind + '.html'), 'w', encoding='utf-8').write(out)
+    open(os.path.join(ROOT, kind + '.html'), 'w', encoding='utf-8', newline='\n').write(out)
 
 def imprint():
     addr = lambda country: f'<p>{COMPANY}<br>{OWNER}<br>{STREET}<br>{CITY}<br>{country}</p>'
@@ -142,12 +142,12 @@ def imprint():
 <footer class="foot"><div class="wrap"><p class="legal"><a href="./">Calcubrick</a> <a href="privacy.html#de">Datenschutz</a> <a href="terms.html#de">Nutzungsbedingungen</a></p></div></footer>
 </body></html>
 '''
-    open(os.path.join(ROOT, 'impressum.html'), 'w', encoding='utf-8').write(out)
+    open(os.path.join(ROOT, 'impressum.html'), 'w', encoding='utf-8', newline='\n').write(out)
 
 for c, _ in LANGS: home(c)
 imprint()
 legal('privacy', 'Privacy policy'); legal('terms', 'Terms of use')
 urls = [BASE + path(c) for c, _ in LANGS] + [BASE + 'privacy.html', BASE + 'terms.html', BASE + 'impressum.html']
-open(os.path.join(ROOT, 'sitemap.xml'), 'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'<url><loc>{u}</loc></url>\n' for u in urls) + '</urlset>\n')
+open(os.path.join(ROOT, 'sitemap.xml'), 'w', newline='\n').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'<url><loc>{u}</loc></url>\n' for u in urls) + '</urlset>\n')
 open(os.path.join(ROOT, '.nojekyll'), 'w').close()
-open(os.path.join(ROOT, '404.html'), 'w', encoding='utf-8').write(head('en', 'Calcubrick: page not found', 'Page not found', BASE + '404.html', BASE) + f'<body class="doc"><header class="hero small"><div class="wrap"><div class="bar"><a class="brand" href="{BASE}">Calcubrick</a></div><h1>This page does not exist</h1><p><a href="{BASE}">Go to the home page</a></p></div></header></body></html>\n')
+open(os.path.join(ROOT, '404.html'), 'w', encoding='utf-8', newline='\n').write(head('en', 'Calcubrick: page not found', 'Page not found', BASE + '404.html', BASE) + f'<body class="doc"><header class="hero small"><div class="wrap"><div class="bar"><a class="brand" href="{BASE}">Calcubrick</a></div><h1>This page does not exist</h1><p><a href="{BASE}">Go to the home page</a></p></div></header></body></html>\n')
