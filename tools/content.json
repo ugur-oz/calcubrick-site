@@ -105,7 +105,7 @@
     "Triangle rectangle et pente de toit (degrés, %, X/12), contrôle d'équerre 3-4-5, répartition égale pour balustres et poteaux"
    ],
    "pro": [
-    "Chevrons, arêtiers, noues et empannons avec coupes et embrèvement",
+    "Chevrons, arêtiers, noues et empannons avec coupes et entaille d’appui",
     "Calcul d'escalier : hauteur de marche, giron, revêtements, épaisseur de marche, nez de marche, repères sur le limon ; escaliers en L et en U avec palier",
     "Mains libres : le téléphone lit les repères à voix haute",
     "Optimisation de débit avec trait de scie et plusieurs longueurs de bois : quoi acheter et comment couper. Calepinage de panneaux",
@@ -413,7 +413,7 @@
     "Rechthoekige driehoek en dakhelling (graden, %, X/12), haaksheid 3-4-5, gelijke verdeling voor balusters en palen"
    ],
    "pro": [
-    "Sporen, hoekkepers, kilkepers en kortelingen met zaaghoeken",
+    "Sporen, hoekkepers, kilkepers en kreupele sporen met zaaghoeken",
     "Trap berekenen: optrede en aantrede, afwerking, trededikte, neus, merktekens op de trapboom; L- en U-trappen met bordes, maten per trap",
     "Handsfree: de telefoon leest de merktekens voor",
     "Zaaglijst en zaagoptimalisatie met zaagsnede en meerdere lengtes: wat kopen en hoe zagen. Plaatzagen voor OSB, MDF en multiplex",
